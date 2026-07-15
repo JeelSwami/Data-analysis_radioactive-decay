@@ -1,0 +1,5 @@
+Radioactive Decay Fit Results
+==============================
+N0 (initial activity)   = 1007.43 +/- 11.00
+lambda (decay constant) = 0.05075 +/- 0.00051
+Half-life               = 13.66 +/- 0.14

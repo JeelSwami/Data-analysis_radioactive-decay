@@ -5,14 +5,13 @@ Simulates a Poisson counting experiment (e.g. Geiger counter measuring
 radioactive decay), then applies real statistical methods to:
   1. Estimate the decay constant (lambda) and half-life via nonlinear fitting
   2. Quantify Poisson counting uncertainty
-  3. Compare Maximum Likelihood Estimation vs. Least-Squares fitting
-  4. Visualize results with proper error bars
+  3. Visualize results with proper error bars
 
 This demonstrates the transferable skill set between experimental physics
 and data science: noisy measurement -> model fitting -> uncertainty
 quantification -> visualization.
 
-Author: [Your Name]
+Author: Jeel Swami
 """
 
 import numpy as np
